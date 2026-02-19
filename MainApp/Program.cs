@@ -109,7 +109,7 @@ Console.WriteLine("Updating student is done.");
 
 foreach (var item in studentServices.GetStudent())
 {
-    Console.WriteLine($"{item.Id}\n{item.Firstname}\n{item.Lastname}\n{item.BirthDate}\n{item.Address}");
+    Console.WriteLine($"{item.Id}\n{item.Firstname}\n{item.Lastname}\n{item.BirthTime}\n{item.Address}");
 }
 
 Console.WriteLine("Showing student after updating");
@@ -120,7 +120,7 @@ Console.WriteLine("Deleting student is done");
 
 foreach (var item in studentServices.GetStudent())
 {
-    Console.WriteLine($"{item.Id}\n{item.Firstname}\n{item.Lastname}\n{item.BirthDate}\n{item.Address}");
+    Console.WriteLine($"{item.Id}\n{item.Firstname}\n{item.Lastname}\n{item.BirthTime}\n{item.Address}");
 }
 
 Console.WriteLine("Showing student after deleting");
